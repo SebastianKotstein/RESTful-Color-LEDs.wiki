@@ -1,6 +1,6 @@
 **Step 1:** Download the latest stable version from [LINK] and extract the content of the downloaded archive to a directory of your choice.
 
-**Step 2:** Make sure that the directory where you have extracted the downloaded content contains a file named ``settings.json`` having the following content:
+**Step 2:** The downloaded archive contains a template file named ``settings.json``. Make sure that this file has been extracted and is in the same directory as ``skotstein.app.ledserver.exe``. If not, create such a file and insert the following content:
 
 ```
 {
