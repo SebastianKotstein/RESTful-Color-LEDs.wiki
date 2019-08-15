@@ -31,6 +31,9 @@ SSID of the WiFi network, e.g. ``"wifiSsid":"MyWiFiNetwork123"``. Furthermore, r
 ### IP Address & Port
 The communication between the LED controllers and the server application is handled via HTTP. ``"targetUrl"`` specifies the server-side HTTP endpoint the LED controllers can communicate to. Replace ``[IP]`` with the IP address or hostname of your system running the server application (i.e. this host system) and replace ``[PORT]`` with the TCP port the server application will listen on, e.g. ``"targetUrl":"http://192.168.0.10:4000/backbone/v1/trunk"``. Don't forget to modify ``"server_port"`` as well and specify **the same** port as in ``"targetUrl"``, e.g. ``"server_port":4000``.
 
+**Note:** In the current implementation, the server application handles both, the communication interface of the REST API as well as the interface for communicating with LED controllers, over the same TCP port and HTTP interface respectively.
+
+
 
 
  
