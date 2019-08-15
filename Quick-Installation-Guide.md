@@ -1,6 +1,7 @@
-**Step 1:** Download the latest stable version from [LINK] and extract the content of the downloaded archive to a directory of your choice. Make sure that this output directory contains a file named ``settings.json`` (if not, create such a file) which is on the same directory level as ``skotstein.app.ledserver.exe``
+**Step 1:** Download the latest stable version from [LINK] and extract the content of the downloaded archive to a directory of your choice. Make sure that this output directory contains a file named ``settings.json`` (if not, create such a file) as well as the executable file ``skotstein.app.ledserver.exe``. Both files must be in the same directory.
 
 **Step 2:** 
+Open the file ``settings.json``
 
 The downloaded archive contains a template file named ``settings.json``. Make sure that this file has been extracted and is in the same directory as ``skotstein.app.ledserver.exe`` (if not, create such a file). 
 
