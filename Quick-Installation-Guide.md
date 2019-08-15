@@ -28,5 +28,9 @@ First of all, we modify the WiFi network settings: Each LED controller (e.g. an 
 To specify WiFi credentials, the following fields have to be modified: Replace ``[SSID]`` with the
 SSID of the WiFi network, e.g. ``"wifiSsid":"MyWiFiNetwork123"``. Furthermore, replace ``[PASSWORD]`` with the password of the specified WiFi network, e.g. ``"wifiPwd":"MySecretPassword"``.
 
+### IP Address & Port
+The communication between the LED controllers and the server application is handled via HTTP. ``"targetUrl"`` specifies the server-side HTTP endpoint the LED controllers can communicate to. Replace ``[IP]`` with the IP address or hostname of your system running the server application (i.e. this host system) and replace ``[PORT]`` with the TCP port the server application will listen on, e.g. ``"targetUrl":"http://192.168.0.10:4000/backbone/v1/trunk"``. Don't forget to modify ``"server_port"`` as well and specify **the same** port as in ``"targetUrl"``, e.g. ``"server_port":4000``.
+
+
 
  
