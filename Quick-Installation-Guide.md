@@ -44,6 +44,8 @@ The server application stores resources such as controller settings, LEDs groups
 ## Step 3: Create Directories for Storing Resources (OPTIONAL)
 Finally, the directories specified in **Step 2d** _can_ be created manually. Make sure that each created directory contains a file named ``ID.config`` having the content ``0`` (``ID.config`` serves as a persistent counter and contains the identifier of the next resource which will be created and stored within the directory, i.e. ``0`` is the identifier of the first resource. The identifier stored in ``ID.config`` is incremented automatically with every new resource). Except of ``ID.config`` the created directories must be empty. The server application will check at startup if the specified directories exists, otherwise it will create all missing directories and ID.config files automatically. Thus, Step 3 is optional.
 
+## Step 4: Start Application
+After you have completed all individual settings, you can start the application by executing ``skotstein.app.ledserver.exe``. Note that the application can only be started with Administrator privileges.
 
 
  
