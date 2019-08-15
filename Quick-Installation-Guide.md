@@ -1,10 +1,7 @@
-**Step 1:** Download the latest stable version from [LINK] and extract the content of the downloaded archive to a directory of your choice. Make sure that this output directory contains a file named ``settings.json`` (if not, create such a file) as well as the executable file ``skotstein.app.ledserver.exe``. Both files must be in the same directory.
+**Step 1:** Download the latest stable version from [LINK] and extract the content of the downloaded archive to a directory of your choice. Make sure that this output directory contains a file named ``settings.json`` (if not, create such a file) as well as the executable file ``skotstein.app.ledserver.exe`` (both files must be in the same directory).
 
 **Step 2:** 
-Open the file ``settings.json``
-
-The downloaded archive contains a template file named ``settings.json``. Make sure that this file has been extracted and is in the same directory as ``skotstein.app.ledserver.exe`` (if not, create such a file). 
-
+Open the file ``settings.json`` and replace the highlighted fields [square brackets] with your individual settings:
 
 ```
 {
@@ -24,3 +21,5 @@ The downloaded archive contains a template file named ``settings.json``. Make su
 	"user_path":"C:\\temp\\LEDs\\users\\"	
 }
 ```
+Specify the name of the WiFi network the LED controllers will connect to:
+ 
